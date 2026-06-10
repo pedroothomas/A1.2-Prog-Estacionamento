@@ -1,5 +1,5 @@
-Aluno: Pedro Gabriel Thomas
-Curso: Sistemas de informação
+Aluno: Pedro Gabriel Thomas;
+Curso: Sistemas de informação;
 Tema: Sistema de Estacionamento
 
 Necessário realizar os seguintes passos para a instalação das ferramentas necessárias:
